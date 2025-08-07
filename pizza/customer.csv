@@ -1,0 +1,11 @@
+CustomerId,Customer_Name,Cust_ContactNo,Customer_Address
+201,John Doe,1234567890,"{""ApartmentNoandName"": ""Apt 101, Sunshine Apartments"", ""Area"": ""Downtown"", ""Pincode"": ""123456""}"
+202,Jane Smith,2345678901,"{""ApartmentNoandName"": ""Flat 202, Green Residency"", ""Area"": ""Uptown"", ""Pincode"": ""234567""}"
+203,Emily Johnson,3456789012,"{""ApartmentNoandName"": ""Suite 303, Blue Towers"", ""Area"": ""Midtown"", ""Pincode"": ""345678""}"
+204,Michael Brown,4567890123,"{""ApartmentNoandName"": ""House 404, Red Villas"", ""Area"": ""Suburbia"", ""Pincode"": ""456789""}"
+205,Jessica Davis,5678901234,"{""ApartmentNoandName"": ""Penthouse 505, Silver Heights"", ""Area"": ""Downtown"", ""Pincode"": ""567890""}"
+206,Daniel Wilson,6789012345,"{""ApartmentNoandName"": ""Villa 606, Golden Meadows"", ""Area"": ""Countryside"", ""Pincode"": ""678901""}"
+207,Sarah Miller,7890123456,"{""ApartmentNoandName"": ""Studio 707, Platinum Plaza"", ""Area"": ""City Center"", ""Pincode"": ""789012""}"
+208,David Martinez,8901234567,"{""ApartmentNoandName"": ""Loft 808, Diamond District"", ""Area"": ""Financial District"", ""Pincode"": ""890123""}"
+209,Laura Garcia,9012345678,"{""ApartmentNoandName"": ""Cabin 909, Emerald Estates"", ""Area"": ""Lakeview"", ""Pincode"": ""901234""}"
+210,James Rodriguez,1234509876,"{""ApartmentNoandName"": ""Duplex 010, Sapphire Suites"", ""Area"": ""Seaside"", ""Pincode"": ""012345""}"

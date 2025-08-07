@@ -1,0 +1,11 @@
+PizzaId,PizzaName,spicy,cheeze,PizzaDescription
+1,Margherita,no,yes,"{'Toppings': ['Tomato', 'Mozzarella', 'Basil']}"
+2,Pepperoni,yes,yes,"{'Toppings': ['Pepperoni', 'Mozzarella', 'Tomato Sauce']}"
+3,BBQ Chicken,yes,yes,"{'Toppings': ['Grilled Chicken', 'BBQ Sauce', 'Onions', 'Cilantro']}"
+4,Veggie Delight,no,yes,"{'Toppings': ['Bell Peppers', 'Olives', 'Onions', 'Tomato', 'Mushrooms']}"
+5,Hawaiian,no,yes,"{'Toppings': ['Ham', 'Pineapple', 'Mozzarella']}"
+6,Meat Lovers,yes,yes,"{'Toppings': ['Pepperoni', 'Sausage', 'Bacon', 'Ham', 'Beef']}"
+7,Four Cheese,no,yes,"{'Toppings': ['Mozzarella', 'Parmesan', 'Gorgonzola', 'Fontina']}"
+8,Buffalo Chicken,yes,yes,"{'Toppings': ['Spicy Chicken', 'Buffalo Sauce', 'Onions', 'Ranch Drizzle']}"
+9,Spinach Alfredo,no,yes,"{'Toppings': ['Spinach', 'Alfredo Sauce', 'Garlic', 'Mozzarella']}"
+10,Mediterranean,no,yes,"{'Toppings': ['Feta Cheese', 'Olives', 'Sun-Dried Tomatoes', 'Spinach']}"
